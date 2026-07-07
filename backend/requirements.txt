@@ -1,0 +1,74 @@
+# DataLens Backend - Simplified Requirements
+# Flexible versioning for faster dependency resolution
+
+# Web Framework
+fastapi>=0.115.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+python-dotenv>=1.1.1
+starlette>=0.38.2
+
+# CrewAI & Agents
+crewai>=1.0.0
+crewai-tools>=1.0.0
+
+# LangChain Integration (Stable 0.2.x stack)
+langchain==0.2.14
+langchain-community==0.2.12
+langchain-core==0.2.33
+langchain-ollama==0.1.1
+langchain-openai==0.1.22
+langchain-text-splitters==0.2.2
+langsmith>=0.1.100
+
+# Database & Storage
+chromadb>=0.5.0
+chroma-hnswlib>=0.7.3
+lancedb>=0.5.7
+SQLAlchemy>=2.0.0
+diskcache>=5.6.0
+
+# LLM Integration
+ollama>=0.3.0
+openai==1.83.0
+litellm>=1.40.0
+instructor==1.12.0
+google-genai>=1.0.0
+
+# Data & Document Processing
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+python-docx>=1.1.0
+pdfplumber>=0.11.0
+pdfminer.six>=20230101
+PyMuPDF>=1.24.0
+pypdfium2>=5.0.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Utilities & Async
+httpx>=0.27.0
+httpcore>=1.0.0
+aiohttp>=3.9.0
+requests>=2.31.0
+pydantic>=2.9.0
+PyYAML==6.0.1
+python-dateutil>=2.8.0
+tenacity>=8.2.0
+rich>=13.0.0
+click>=8.1.0
+typer>=0.9.0
+tiktoken>=0.7.0
+
+# Telemetry (Looser constraints)
+opentelemetry-api>=1.25.0
+opentelemetry-sdk>=1.25.0
+opentelemetry-instrumentation-fastapi>=0.45b0
+posthog>=3.5.0
+
+# System
+setuptools>=69.0.0
+packaging>=23.0
+certifi>=2024.0.0
+watchfiles>=0.21.0

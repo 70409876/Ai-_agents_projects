@@ -1,0 +1,47 @@
+# 6-Agent RAG System Configuration
+system:
+  docs_path: "./documents"
+  vector_store_path: "./chroma_db"
+  ollama_base_url: "http://localhost:11434"
+
+# Agent LLMs (all use Google Gemini)
+llm:
+  default_model: "llama3.2"
+  query_analyzer: "llama3.2"
+  rag_researcher: "llama3.2"
+  schema_extractor: "llama3.2"
+  code_architect: "llama3.2"
+  code_validator: "llama3.2"
+  insight_synthesizer: "llama3.2"
+
+# Document Processing
+rag:
+  chunk_size: 1000
+  chunk_overlap: 200
+  supported_formats:
+    - .xlsx
+    - .xls
+    - .docx
+    - .pdf
+    - .txt
+
+# Verified Package Versions (your pip list)
+packages:
+  core:
+    fastapi: "0.115.0"
+    uvicorn: "0.30.6"
+    python_multipart: "0.0.9"
+  crewai:
+    crewai: "0.60.0"
+    crewai_tools: "0.8.3"
+  data:
+    pandas: "2.2.2"
+    plotly: "5.24.1"
+    openpyxl: "3.1.5"
+  langchain:
+    community: "0.3.1"
+    ollama: "0.2.2"
+    text_splitters: "0.2.4"
+  loaders:
+    pymupdf: "1.24.9"
+    chromadb: "0.5.5"
